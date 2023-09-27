@@ -42,6 +42,6 @@ By specifying the desired version in the Pod template, the ReplicaSet will ensur
 
 A ReplicaSet manages a specified number of replicas for a generic application. A DaemonSet, on the other hand, ensures that a copy of your app runs on every node in the cluster.
 
-**12. What happens if you delete a ReplicaSet? Do the associated Pods get deleted **as well?
+**12. What happens if you delete a ReplicaSet? Do the associated Pods get deleted as well?**
 
 If you delete a ReplicaSet, by default, the associated Pods will also be deleted. This is because the ReplicaSet manages those Pods.
